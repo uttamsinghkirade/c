@@ -25,10 +25,10 @@ int main() {
     if (a >= 'A' && a <= 'Z') {
         printf("The character is an uppercase letter\n");
     } 
-    else if (a >= 'a' && a <= 'z') {
+    if (a >= 'a' && a <= 'z') {
         printf("The character is a lowercase letter\n");
     } 
-    else if (a >= '0' && a <= '9') {
+    if (a >= '0' && a <= '9') {
         printf("The character is a digit\n");
     } 
     else {
