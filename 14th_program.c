@@ -1,15 +1,15 @@
+
 #include <stdio.h>
 int main() {
-    int a,b,c;
+    int a, b, c;
     printf("\nEnter the number : ");
-    scanf("%d",&a);
-    b=1;
-    while(b<=a);
-    {
+    scanf("%d", &a);
+    b = 1;
+    c = 1;                 
+    while (b <= a) {
+        c = c * b;          
         b++;
-        c=b*1;
-        printf("The factorial of the number is \n%d",c);
     }
-    
+    printf("The factorial of the number is \n%d", c);
     return 0;
 }
